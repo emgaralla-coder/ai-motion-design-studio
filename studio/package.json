@@ -1,0 +1,41 @@
+{
+  "name": "ai-motion-design-studio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "new": "node --import tsx scripts/run.ts new",
+    "studio": "node --import tsx scripts/run.ts studio",
+    "preflight": "node --import tsx scripts/run.ts check",
+    "proof": "node --import tsx scripts/run.ts proof",
+    "render": "node --import tsx scripts/run.ts render",
+    "qc": "node --import tsx scripts/run.ts qc",
+    "test": "node --import tsx --test test/*.test.ts",
+    "smoke": "node --import tsx test/smoke.ts",
+    "check": "tsc --noEmit && npm test && npm run smoke",
+    "demo": "node --import tsx scripts/run.ts demo"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "6.0.0",
+    "@remotion/bundler": "4.0.553",
+    "@remotion/cli": "4.0.553",
+    "@remotion/media": "4.0.553",
+    "@remotion/renderer": "4.0.553",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/pngjs": "6.0.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.18",
+    "typescript": "5.9.3"
+  }
+}

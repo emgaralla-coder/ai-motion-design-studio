@@ -1,0 +1,42 @@
+{
+  "project": {
+    "concept": {
+      "audience": "Motion designers and creative developers",
+      "objective": "Show how a validated scene plan becomes a motion graphic",
+      "premise": "Intentional motion starts with a clear plan",
+      "arc": "Introduce the idea, compare approaches, close with the result",
+      "artDirection": "Dark navy, warm white typography, mint accent",
+      "sound": "Silent demo; no audio assets required"
+    },
+    "format": "portrait",
+    "fps": 30,
+    "palette": { "paper": "#101722", "ink": "#FCFAF6", "accent": "#82EBCD" },
+    "scenes": [
+      {
+        "id": "idea", "from": 0, "to": 90, "hit": 15,
+        "beat": "Opening", "visual": "Headline lifts into place; accent line follows",
+        "motivation": "Make the subject clear immediately",
+        "title": "Design the intention.",
+        "detail": "A scene begins with a purpose.",
+        "template": "statement", "motion": "lift", "transition": "cut"
+      },
+      {
+        "id": "contrast", "from": 90, "to": 180, "hit": 105,
+        "beat": "Comparison", "visual": "Wipe reveals a stacked comparison",
+        "motivation": "Contrast arbitrary motion with deliberate timing",
+        "title": "Motion with purpose",
+        "detail": "Decoration without a plan",
+        "template": "comparison", "motion": "lift", "transition": "wipe"
+      },
+      {
+        "id": "result", "from": 180, "to": 270, "hit": 195,
+        "beat": "Payoff", "visual": "Fade into a final statement",
+        "motivation": "End with a memorable action",
+        "title": "Plan. Render. Review.",
+        "detail": "Every frame has a job.",
+        "template": "statement", "motion": "lift", "transition": "fade"
+      }
+    ],
+    "audio": []
+  }
+}

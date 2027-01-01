@@ -1,0 +1,31 @@
+{
+  "project": {
+    "concept": {
+      "audience": "",
+      "objective": "",
+      "premise": "",
+      "arc": "",
+      "artDirection": "",
+      "sound": ""
+    },
+    "format": "portrait",
+    "fps": 30,
+    "palette": { "paper": "#101722", "ink": "#FCFAF6", "accent": "#82EBCD" },
+    "scenes": [
+      {
+        "id": "s01",
+        "from": 0,
+        "to": 0,
+        "hit": 0,
+        "beat": "",
+        "visual": "",
+        "motivation": "",
+        "title": "",
+        "template": "statement",
+        "transition": "cut",
+        "motion": "still"
+      }
+    ],
+    "audio": []
+  }
+}
